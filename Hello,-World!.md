@@ -1,3 +1,3 @@
 Hello, World!
 
-Click [here](https://github.com/OwlNavi/345_app/wiki)for home.
+Click [here](https://github.com/OwlNavi/345_app/wiki) for home.
