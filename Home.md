@@ -1,6 +1,17 @@
-Welcome to the 345_app wiki!
+# Welcome to the 345_app wiki!
 
 Google drive page: https://docs.google.com/document/d/1Y-EYKYYDSLTmF3DmeBV-9-j3yPzE8YXcwdDMx7_yQ8w/edit#
 
-### Deliverables
-1. [Deliverable One](https://github.com/OwlNavi/345_app/wiki/Deliverable-One)
+# Project Idea - Home Based Daily Task Manager
+## Initial idea:
+“I had an idea for our app. I'm a little older than most students, and I have 2 children. My son William has slight ADHD and autism. Think Sheldon from Big Bang Theory. One thing that I find for him is that he really needs a very regimented sand strict schedule (I'm not talking about a calendar app!). Everything needs to be spelled out, and minimal surprises (he just can't cope). So the app would be task based, have you eaten breakfast? have you brushed your teeth? have you put dirty clothes in the hamper? done homework etc etc. Tick off the ones that are complete (in a fun way) then maybe message another device that's owned by the parent/caregiver when tasks are completed or not completed. There could be a reward system for when tasks are done.”
+
+* Target audience: children below ~12 i.e assumed they are with a parent or teacher
+* First installation parent sets up the tasks
+* Admin/user functionality
+* * Rewards system for completion of all the tasks
+* Relationship between devices, swap  between modes
+* Email alert to parents phone
+* Integration with google calendar
+
+Set it up in a way that it could be used for anyone who wants to manage their scheduling, checks/reminders
