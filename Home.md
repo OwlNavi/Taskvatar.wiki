@@ -9,7 +9,7 @@ Google drive page: https://docs.google.com/document/d/1Y-EYKYYDSLTmF3DmeBV-9-j3y
 * Target audience: children below ~12 i.e assumed they are with a parent or teacher
 * First installation parent sets up the tasks
 * Admin/user functionality
-* * Rewards system for completion of all the tasks
+* Rewards system for completion of all the tasks
 * Relationship between devices, swap  between modes
 * Email alert to parents phone
 * Integration with google calendar
