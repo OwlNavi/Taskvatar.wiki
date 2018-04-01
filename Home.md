@@ -4,6 +4,8 @@ Google drive page: https://docs.google.com/document/d/1Y-EYKYYDSLTmF3DmeBV-9-j3y
 
 Markdown cheat sheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
+Androidify: https://play.google.com/store/apps/details?id=com.google.android.apps.androidify
+
 # Project Idea - Home Based Daily Task Manager
 ## Initial idea:
 “I had an idea for our app. I'm a little older than most students, and I have 2 children. My son William has slight ADHD and autism. Think Sheldon from Big Bang Theory. One thing that I find for him is that he really needs a very regimented sand strict schedule (I'm not talking about a calendar app!). Everything needs to be spelled out, and minimal surprises (he just can't cope). So the app would be task based, have you eaten breakfast? have you brushed your teeth? have you put dirty clothes in the hamper? done homework etc etc. Tick off the ones that are complete (in a fun way) then maybe message another device that's owned by the parent/caregiver when tasks are completed or not completed. There could be a reward system for when tasks are done.”
