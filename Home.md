@@ -1,6 +1,8 @@
 # Welcome to the 345_app wiki!
 
-Google drive page: https://docs.google.com/document/d/1Y-EYKYYDSLTmF3DmeBV-9-j3yPzE8YXcwdDMx7_yQ8w/edit#
+Craig Thomas thocr943@student.otago.ac.nz 5528391
+Josh April miho19@hotmail.co.nz 4741712
+Shaun Henderson kurdtpage@gmail.com 6484285
 
 Markdown cheat sheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
