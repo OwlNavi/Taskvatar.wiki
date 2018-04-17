@@ -1,12 +1,11 @@
 # Welcome to the 345_app wiki!
 
-Craig Thomas thocr943@student.otago.ac.nz 5528391
-Josh April miho19@hotmail.co.nz 4741712
-Shaun Henderson kurdtpage@gmail.com 6484285
+* Craig Thomas thocr943@student.otago.ac.nz 5528391
+* Josh April miho19@hotmail.co.nz 4741712
+* Shaun Henderson kurdtpage@gmail.com 6484285
 
-Markdown cheat sheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-
-Androidify: https://play.google.com/store/apps/details?id=com.google.android.apps.androidify
+* Markdown cheat sheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+* Androidify: https://play.google.com/store/apps/details?id=com.google.android.apps.androidify
 
 # Project Idea - Home Based Daily Task Manager
 ## Initial idea:
