@@ -13,8 +13,8 @@
 * user with different tasks
 
 ## Timeline
-Wk23: Views, transitions
-Wk30: Classes for tasks, user, avatar
-Wk07: Persistence, set up database
-Wk14: Advanced features, catch up
-Wk21: Testing
+* Wk23: Views, transitions
+* Wk30: Classes for tasks, user, avatar
+* Wk07: Persistence, set up database
+* Wk14: Advanced features, catch up
+* Wk21: Testing
