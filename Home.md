@@ -8,6 +8,7 @@ and
 * Markdown cheat sheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 * Androidify: https://play.google.com/store/apps/details?id=com.google.android.apps.androidify
 * Android Studio design constraints/layouts: https://developer.android.com/training/constraint-layout/
+* RecyclerView: https://www.androidhive.info/2016/01/android-working-with-recycler-view/
 
 # Project Idea - Home Based Daily Task Manager
 ## Initial idea:
