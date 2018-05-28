@@ -17,6 +17,12 @@ The avatar is able to be manipulated, holding a longClick on the red square will
 Unfortunately upon attempting to implement fragments, we were unable to add adjustable colours of the arms or legs. Another fragment which will contain the RecyclerView containing a list of components which are adjustable will be implemented e.g. adjusting leg colour.
 A current issue which is the fault of implementing the fragment is that once the activity is created i.e. avatar_home or activity_main for the first time, the avatar is redrawn. After that, the avatar will persist with its current action. A long click on the avatar on the home_page will cause the avatar to move, once the user clicks and goes to the avatar_home page, the avatar is redrawn and is stationary, this is not intended is may be caused by our graphical initialization of the avatar being in the onCreateView method which is called when an activity is create. Correction to this would be to further our understanding into the lifecycle of fragments and how to properly implement proper communication between the fragment and its host activity.
 
+We were unable to attempt to implement a user account with different tasks but because the database is working now this should be implemented in the future.
+Despite the avatar not being in working condition currently, the foundations for our task manager application is there. We will be implementing fragments into all aspects of our application if we are able to implement it properly for the avatar.
+
+[Current commit](https://github.com/OwlNavi/345_app/commit/fca7010609077e90b40789347b1a198fd48942f0)
+
+
    
 
 
