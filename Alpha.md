@@ -1,0 +1,1 @@
+Initially we had a number of tasks we wanted to complete for the alpha as [listed](https://github.com/OwlNavi/345_app/wiki/Aim-for-alpha#tasks).
