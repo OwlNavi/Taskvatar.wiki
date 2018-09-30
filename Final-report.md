@@ -1,7 +1,7 @@
 # COSC345 Assignment Four Report
 ## Project
-Our project is called Taskvatar. The disability we are catering to is children with ADD/ADHD. Our app helps them to manage everyday tasks, and rewards them by allowing them to customize an avatar. Our goal was to ensure both parents and children found the app fun and easy to use.
-The github URL is: [https://github.com/OwlNavi/Taskvatar](https://github.com/OwlNavi/Taskvatar) **We need to create a new tag for this**
+Our project is called Taskvatar. The disability we are catering to is children with ADD/ADHD. Our app helps them to manage everyday tasks, and rewards them by allowing them to customize an avatar. Our goal was to ensure both parents and children found the app fun and easy to use.  
+The github URL is: [https://github.com/OwlNavi/Taskvatar](https://github.com/OwlNavi/Taskvatar)
 ## Team members
 - Craig Thomas thocr943@student.otago.ac.nz 5528391
 - Shaun Henderson kurdtpage@gmail.com 6484285
