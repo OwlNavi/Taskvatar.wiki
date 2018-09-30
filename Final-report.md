@@ -45,6 +45,7 @@ A guide for new users on how to use Taskvatar
 - To add tasks, click on the menu button in the top right and select “Tasks” then “New Task”
 - After adding the tasks you want to keep track of, the “Home” button will take you back to the main screen
 - Touch a task to complete it, and the task will go green and the Completed tasks tally at the bottom will increment
+- When you have earned 10 points, go and customize your avatar!
 ## New Developer Guide
 ### Adding body parts
 1. To add new body parts and other customisation options you should add the body part image in .png format to the app resources in **res/drawable**. Note that adding a new resource will change the id’s of the existing resources, users may need to recreate their avatars
