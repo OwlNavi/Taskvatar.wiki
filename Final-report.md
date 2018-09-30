@@ -31,6 +31,12 @@ These are some features that are within the scope of the project, but we did not
 - Custom alarm sounds
 - Bodyparts are worth different amounts of points
 - More avatar body parts
+    - Customization of background for important events
+        - Christmas/easter
+        - Birthdays
+        - Region anniversary
+        - School holidays
+        - Season start (summer, winter, etc)
 - When editing avatar, have images instead of text
 - Default tasks, better first user experience
 - Reset alarms every day
