@@ -73,6 +73,7 @@ Access to the database is provided by the helper/DatabaseHelper class. This prov
 - read* methods return either an ArrayList of objects or a single object of the required type
 - update* methods act upon existing data and return a Boolean indicating whether the operation successful or not
 - delete* methods return an int which is the number of items deleted  
+
 All tables have a PK called "_id" (referred to as `_ID` in java), this is immutable.  
 The names of columns in the database is in **helper/DatabaseColumnNames**.  
 **Important:** If you make ANY changes to either of these files, make sure you increment `DATABASE_VERSION`. If you don’t do this, the app will crash. When the app detects a new version, it will delete data and recreate new tables.
