@@ -81,6 +81,9 @@ The names of columns in the database is in **helper/DatabaseColumnNames**.
 - Reorganising code into methods oppose to populating the onCreate functions with initializing code for views
 - Customisation options such as the type of crown should be read from the database instead of hardcoding options into a switch statement in `view/AvatarHome`
 ## References
-**Sasha April**
-[sasha_april@hotmail.com](mailto:sasha_april@hotmail.com)
-Employed to work with an ADHD child.
+**Sasha April**  
+[sasha_april@hotmail.com](mailto:sasha_april@hotmail.com)  
+Employed to work with an ADHD child.  
+
+**Kirsten Philip**  
+Parent of child with behavioral difficulties 
