@@ -87,3 +87,6 @@ Employed to work with an ADHD child.
 
 **Kirsten Philip**  
 Parent of child with behavioral difficulties 
+
+**Debra Walker**  
+Parent of child with behavioral difficulties 
